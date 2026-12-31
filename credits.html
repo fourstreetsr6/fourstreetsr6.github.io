@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Four Streets · Credits</title><style>body{background:#101d22;color:#fff9e9;max-width:860px;margin:32px auto;padding:18px;font:16px/1.6 system-ui}a{color:#ffd17a}pre{white-space:pre-wrap;font:14px/1.6 system-ui}</style><h1>Credits and map data</h1><p><a href="./">Back to the game</a></p><p>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Selected geographic data under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL)</a>. Download the exact reduced machine-readable files: <a href="map-data/hyd.json">Hyderabad</a>, <a href="map-data/mum.json">Mumbai</a>, <a href="map-data/ggn.json">Gurugram</a>, <a href="map-data/blr.json">Bengaluru</a>. <a href="map-data/gameplay-extensions.json">R6 fictional boundary additions</a>.</p><p>Includes <a href="gl-matrix-LICENSE.txt">gl-matrix MIT license</a>. Original fictional characters and dialogue; no real creator likeness or voice cloning. Speech uses your browser's available voices and subtitles.</p><pre># Sources and attribution
+
+## Geography
+
+© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Geographic records are supplied under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Individual database contents are subject to the [Database Contents License](https://opendatacommons.org/licenses/dbcl/1-0/). This public build includes the selected geographic database as four downloadable JSON files below. The attribution and source bounding-box URL are embedded in each JSON file.
+
+The city origins use longitude and latitude. For each way, the source ID, broad feature class and local x and z polyline are retained. The local coordinates are metres approximately east and south of the file origin, using 111319.49 times cosine of origin latitude for longitude and 110960 for latitude. The engine turns these into model coordinates by translation and rotation. The rendered street strips, pavement widths, ornament, access limits, traffic paths and scenery use artistic approximations. The datasets have been reduced to remove unused attributes, including account and address metadata. The model does not describe an official access plan.
+
+| Exterior | Principal mapped records |
+|---|---|
+| Charminar | 238186115 and the circle including 27932548 |
+| Gateway of India | 28845634, shoreline 206817494 |
+| Cyber Hub | 844694020, neighbouring offices 127237413 and 127237436, rail 360422867 |
+| Vidhana Soudha | Drum footprints 371511885, 363474993, 363474995, 363474989 and 363474991, road 362206700 |
+
+## Materials and software
+
+[Poly Haven](https://polyhaven.com/license) publishes its assets under CC0. The player includes resampled and tinted maps from these assets.
+
+- [Plastered Wall 02](https://polyhaven.com/a/plastered_wall_02), [Sandstone Blocks 04](https://polyhaven.com/a/sandstone_blocks_04), [Stone Tiles 02](https://polyhaven.com/a/stone_tiles_02), [Asphalt 01](https://polyhaven.com/a/asphalt_01)
+- [Grass Ground](https://polyhaven.com/a/grass_ground), [Concrete Wall 004](https://polyhaven.com/a/concrete_wall_004), [Concrete Pavement 02](https://polyhaven.com/a/concrete_pavement_02), [Stone Brick Wall 001](https://polyhaven.com/a/stone_brick_wall_001)
+- [Kloofendal 48d partly cloudy pure sky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)
+
+The bundled gl-matrix 3.4.4 library is distributed under the MIT license. Its license text is in project/vendor and inside the compiled game. Signs were rasterized with installed Noto and DejaVu fonts. No font binary is distributed.
+
+Landmark and place names identify locations only. Nothing here asserts endorsement or public release clearance. The player contains original anonymous bystanders. Characters are fictional. No other title&#x27;s assets, public-figure likenesses, restricted interiors or residential reconstructions are included.
+
+## R3 human models and new surfaces
+
+The game uses a simplified head and neck subset of the [MakeHuman base mesh](https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj), which the file header explicitly releases under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) in September 2020. Original holders are Data Collection AB, Joel Palmius and Jonas Hauquier. The source OBJ has SHA-256 `8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c`. Only the reduced head and neck topology is included in data/head.json. It is transformed, shaded and combined with separate hair, eyewear, clothing, limbs and accessories in the game&#x27;s compiler. It represents anonymous passers-by. The archive contains no MakeHuman application code.
+
+The R3 shop displays, tinted glass pattern, drain cover, reflection atlas, leaf cutouts, stalls and details are procedural work. The road and paving variations reuse the CC0 underlying textures credited above. The older gameplay images in evidence/previous are compressed copies of the R4 private playtest&#x27;s starting and delivery frames for comparison. They are kept outside the playable file. The independent public reference photographs are likewise kept outside the game.
+
+
+## R4 additional work
+
+The same CC0 base mesh provided the reduced hand and forearm geometry in data/hand.json. The optional extractor is build/hand.py. The clothing shells, trim, procedural fabric, surface wear, vehicle body and details, overlays, roadside objects and public exterior detailing are project work. All human meshes depict fictional, anonymous pedestrians. No additional likeness, photo or geographic database was introduced.
+
+The harbour and Cyber Hub service roads were designed for game movement. Their geometry and the destination bays are fictional. The road data files still contain the original reduced ODbL records. The R4 comparison images used here were captured with the same starting poses and the same delivery camera inputs up to the frames shown.
+
+## R5 scenery and characters
+
+The denser head in data/head.json was extracted from the same CC0 MakeHuman base mesh described above. No trainer, photographic face or likeness is included. The fictional driver, vehicle interior, street furniture, foliage, shop and office details, garment patterns and foliage masks are original additions. Environment maps are captures of the game world with the actors excluded. They reuse the existing environment, including its credited sky and surface maps. These additions introduce no other third-party asset pack.
+
+## R6
+
+R6 adds original fictional dialogue, browser speech synthesis using available system voices (no cloned speaker or recorded creator audio), original electronic sound effects and virtual geometric target discs. It has no real-person likeness or endorsement, no real private premises or physical weapon models. Four small playable road-end strips extend the existing authored model along existing mapped roadways; their geometry is original gameplay boundary editing and is not an official access map. A machine-readable copy of the selected ODbL database is distributed via the credits page. All existing static assets remain as credited above.
+</pre></html>
